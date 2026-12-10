@@ -19,7 +19,7 @@ Sempre que for criar ou ajustar: o recibo digital de coleta, o certificado de pa
 
 **Fonte:** Inter (Google Fonts), pesos 400/500/600/700.
 
-**Logo:** usar sempre o arquivo `assets/logo-reuse.jpg` (o logo oficial da Reuse — gota em gradiente laranja→amarelo, dentro de um círculo). Nunca recriar ou redesenhar o logo a partir de descrição; sempre usar a imagem deste arquivo. Posicionar sempre ao lado do nome "REUSE" em maiúsculas, peso 700.
+**Logo:** usar sempre o arquivo `assets/logo-reuse.png` (o logo oficial da Reuse — gota em gradiente laranja→amarelo, dentro de um círculo). Nunca recriar ou redesenhar o logo a partir de descrição; sempre usar a imagem deste arquivo. Posicionar sempre ao lado do nome "REUSE" em maiúsculas, peso 700.
 
 **Dados fixos da Reuse (coleta e transporte):**
 - Reuse Comércio de Óleo Vegetal Usado Ltda
