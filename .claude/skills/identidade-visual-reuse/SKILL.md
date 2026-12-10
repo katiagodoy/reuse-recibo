@@ -40,6 +40,7 @@ Sempre que for criar ou ajustar: o recibo digital de coleta, o certificado de pa
 ## Dois formatos de documento
 
 ### 1. Recibo digital de coleta (uso frequente, por coleta)
+- **Orientação: retrato (vertical)**, largura próxima de uma folha A4 em pé (ex.: 640px de largura por conteúdo que cresce para baixo). Nunca paisagem.
 - Cabeçalho: logo + REUSE + dados da empresa (esquerda); "Recibo de coleta", número e data/hora (direita). Borda superior e inferior do cabeçalho em **laranja**.
 - Bloco "Cliente": nome, CNPJ, endereço, responsável (nutricionista).
 - Duas caixas lado a lado, borda **laranja**: litros de óleo coletado (+ peso aproximado) e produtos entregues em troca.
@@ -48,6 +49,7 @@ Sempre que for criar ou ajustar: o recibo digital de coleta, o certificado de pa
 - Rodapé: código de verificação e aviso de segunda via pelo WhatsApp.
 
 ### 2. Certificado de parceria sustentável (anual, fim de ano)
+- **Orientação: paisagem (horizontal)**, formato A4 deitada (ex.: proporção aproximada de 1100px de largura por 800px de altura, sem rolagem — tudo visível numa folha só). Nunca retrato.
 - Cabeçalho: logo + REUSE + tagline; edição/ano no canto superior direito.
 - Moldura decorativa em **laranja**.
 - Título: "CERTIFICADO DE PARCERIA SUSTENTÁVEL" + "Parceiro da Economia Circular [ano]" (com linha de destaque **laranja**).
